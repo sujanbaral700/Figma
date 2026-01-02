@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background-color: white;
+    color: black;
+}
+
+.navbar {
+    width: 100%;
+    padding: 20px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: blue;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li {
+    cursor: pointer;
+    color: gray;
+    font-size: 15px;
+}
+
+.nav-links .active {
+    color: blue;
+    position: relative;
+}
+
+.nav-links .active::after {
+    content: "";
+    width: 100%;
+    height: 2px;
+    background-color: blue;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+}
+
+.container {
+    display: flex;
+    margin: 60px 80px;   
+}
+
+.left {
+    width: 50%;
+}
+
+.left h1 {
+    font-size: 32px;
+    color: blue;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 30px;
+}
+
+form label {
+    font-size: 14px;
+    color: gray;
+    display: block;
+    margin-bottom: 6px;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 18px;
+    outline: none;
+}
+
+form input:focus {
+    border-color: blue;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 13px;
+}
+
+.options a {
+    color: blue;
+    text-decoration: none;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.login-btn {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.signup-btn {
+    background-color: white;
+    color: blue;
+    border: 1px solid blue;
+    padding: 12px 30px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.or {
+    font-size: 13px;
+    color: gray;
+    margin-bottom: 15px;
+}
+
+.social {
+    display: flex;
+    gap: 20px;
+}
+
+.social a {
+    text-decoration: none;
+    font-size: 14px;
+    color: blue;
+}
+
+.right {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right img {
+    max-width: 80%;
+}
